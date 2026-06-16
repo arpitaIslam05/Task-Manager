@@ -1,0 +1,56 @@
+
+> task-manager@1.0.0 web C:\Users\islam\OneDrive\Desktop\Task-Manager
+> expo start --web "--port" "8081"
+
+Starting project at C:\Users\islam\OneDrive\Desktop\Task-Manager
+Using src/app as the root directory for Expo Router.
+React Compiler enabled
+Starting Metro Bundler
+
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+λ Bundled 5541ms node_modules\.pnpm\@expo+router-server@56.0.13_972a7c6e44cfae0aab9f608cc91517e3\node_modules\@expo\router-server\node\render.js (1352 modules)
+Web Bundled 6528ms node_modules\.pnpm\expo-router@56.2.9_fbefe0d1c8626b5b655af12abe495677\node_modules\expo-router\entry.js (1317 modules)
+Web Bundling failed 6399ms node_modules\.pnpm\expo-router@56.2.9_fbefe0d1c8626b5b655af12abe495677\node_modules\expo-router\entry.js (1 module)
+λ Bundling failed 6843ms node_modules\.pnpm\@expo+router-server@56.0.13_972a7c6e44cfae0aab9f608cc91517e3\node_modules\@expo\router-server\node\render.js (1 module)
+
+Metro error: Unable to resolve module merge-options from C:\Users\islam\OneDrive\Desktop\Task-Manager\node_modules\.pnpm\@react-native-async-storage_f97d24b713e6e4b3dbbb44585d16df59\node_modules\@react-native-async-storage\async-storage\lib\module\AsyncStorage.js: merge-options could not be found within the project or in these directories:
+  node_modules\.pnpm\@react-native-async-storage_f97d24b713e6e4b3dbbb44585d16df59\node_modules\@react-native-async-storage\async-storage\node_modules
+  node_modules\.pnpm\@react-native-async-storage_f97d24b713e6e4b3dbbb44585d16df59\node_modules
+  node_modules\.pnpm\node_modules
+  node_modules
+[0m [90m  9 |[39m [90m */[39m
+ [90m 10 |[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m mergeOptions [36mfrom[39m [32m"merge-options"[39m[33m;[39m
+ [90m    |[39m                           [31m[1m^[22m[39m
+ [90m 12 |[39m
+ [90m 13 |[39m [90m// eslint-disable-next-line @typescript-eslint/ban-types[39m
+ [90m 14 |[39m[0m
+
+Import stack:
+
+ node_modules\.pnpm\@react-native-async-storage_f97d24b713e6e4b3dbbb44585d16df59\node_modules\@react-native-async-storage\async-storage\lib\module\AsyncStorage.js
+ | import "merge-options"
+
+ node_modules\.pnpm\@react-native-async-storage_f97d24b713e6e4b3dbbb44585d16df59\node_modules\@react-native-async-storage\async-storage\lib\module\index.js
+ | import "./AsyncStorage"
+
+ src\utils\task-storage.ts
+ | import "@react-native-async-storage/async-storage"
+
+ src\hooks\use-task-board.tsx
+ | import "@/utils/task-storage"
+
+ src\app\_layout.tsx
+ | import "@/hooks/use-task-board"
+
+ src\app (require.context)
+
+
+
+λ Bundled 3588ms node_modules\.pnpm\@expo+router-server@56.0.13_972a7c6e44cfae0aab9f608cc91517e3\node_modules\@expo\router-server\node\render.js (1 module)
+Web Bundled 8524ms node_modules\.pnpm\expo-router@56.2.9_fbefe0d1c8626b5b655af12abe495677\node_modules\expo-router\entry.js (1 module)
+λ Bundled 5148ms node_modules\.pnpm\@expo+router-server@56.0.13_972a7c6e44cfae0aab9f608cc91517e3\node_modules\@expo\router-server\node\render.js (1 module)
+λ Bundled 2754ms node_modules\.pnpm\@expo+router-server@56.0.13_972a7c6e44cfae0aab9f608cc91517e3\node_modules\@expo\router-server\node\render.js (1 module)
+Web Bundled 9885ms node_modules\.pnpm\expo-router@56.2.9_fbefe0d1c8626b5b655af12abe495677\node_modules\expo-router\entry.js (1 module)
+Web Bundled 7462ms node_modules\.pnpm\expo-router@56.2.9_fbefe0d1c8626b5b655af12abe495677\node_modules\expo-router\entry.js (1 module)

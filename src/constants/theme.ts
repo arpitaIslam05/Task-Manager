@@ -9,22 +9,76 @@ import { Platform } from 'react-native';
 
 export const Colors = {
   light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
+    text: '#172033',
+    background: '#FFFDF8',
+    backgroundElement: '#FFFFFF',
+    backgroundSelected: '#FFEDD5',
+    textSecondary: '#6B7280',
+    border: '#E5E7EB',
+    primary: '#F97316',
+    primarySoft: '#FFEDD5',
+    primaryDeep: '#9A3412',
+    success: '#16A34A',
+    successSoft: '#DCFCE7',
+    successDeep: '#15803D',
+    warning: '#F59E0B',
+    danger: '#DC2626',
+    dangerSoft: '#FEF2F2',
+    column: '#FFF7ED',
+    columnBorder: '#FED7AA',
+    completedBorder: '#86EFAC',
+    white: '#FFFFFF',
   },
   dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
+    text: '#FFF7ED',
+    background: '#17110D',
+    backgroundElement: '#241B15',
+    backgroundSelected: '#43260F',
+    textSecondary: '#D6C4B5',
+    border: '#4B3528',
+    primary: '#FB923C',
+    primarySoft: '#43260F',
+    primaryDeep: '#FFEDD5',
+    success: '#4ADE80',
+    successSoft: '#12351F',
+    successDeep: '#BBF7D0',
+    warning: '#FBBF24',
+    danger: '#F87171',
+    dangerSoft: '#3B1717',
+    column: '#201711',
+    columnBorder: '#5E3B22',
+    completedBorder: '#166534',
+    white: '#FFFFFF',
   },
 } as const;
 
 export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
+
+export const AppTheme = {
+  radius: {
+    sm: 4,
+    md: 6,
+    lg: 8,
+    xl: 8,
+    pill: 999,
+  },
+  shadow: {
+    sm: '0 2px 8px rgba(23, 32, 51, 0.06)',
+    md: '0 6px 18px rgba(23, 32, 51, 0.09)',
+  },
+} as const;
+
+export const BoardAccents = {
+  pending: Colors.light.primary,
+  ongoing: Colors.light.successDeep,
+  done: Colors.light.success,
+} as const;
+
+export const PriorityColors = {
+  low: Colors.light.success,
+  medium: Colors.light.primary,
+  high: Colors.light.danger,
+} as const;
 
 export const Fonts = Platform.select({
   ios: {

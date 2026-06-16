@@ -4,13 +4,16 @@
   "version": "1.0.0",
   "dependencies": {
     "@expo/ui": "~56.0.16",
+    "@react-native-async-storage/async-storage": "2.2.0",
     "expo": "~56.0.9",
     "expo-constants": "~56.0.17",
+    "expo-dev-client": "~56.0.20",
     "expo-device": "~56.0.4",
     "expo-font": "~56.0.5",
     "expo-glass-effect": "~56.0.4",
     "expo-image": "~56.0.10",
     "expo-linking": "~56.0.13",
+    "expo-notifications": "~56.0.16",
     "expo-router": "~56.2.9",
     "expo-splash-screen": "~56.0.10",
     "expo-status-bar": "~56.0.4",
@@ -29,12 +32,18 @@
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
+    "eas-cli": "^20.1.0",
+    "eslint": "^9.39.4",
+    "eslint-config-expo": "~56.0.4",
     "typescript": "~6.0.3"
   },
   "scripts": {
     "start": "expo start",
+    "start:dev-client": "expo start --dev-client",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo start --android",
+    "build:development:android": "eas build --platform android --profile development",
+    "build:apk": "npx eas-cli@latest build --platform android --profile apk",
     "ios": "expo start --ios",
     "web": "expo start --web",
     "lint": "expo lint"
